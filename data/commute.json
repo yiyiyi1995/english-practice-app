@@ -1,15 +1,65 @@
 {
-  "updated_at": "2026-11-29T07:36:45.662385Z",
+  "updated_at": "2026-11-29T20:38:01.383091Z",
   "items": [
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "The Global Story: How to prove a genocide",
+      "summary": "On Thursday, the International Court of Justice found Myanmar guilty of committing genocide against the Rohingya minority. The case concerns the 2017 attacks on Rohingya people by Myanmar’s military, in which thousands of Rohingya were kil…",
+      "link": "http://www.bbc.co.uk/programmes/p0pq7pk0",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq7nsz.mp3",
+      "duration": 29,
+      "published": "2026-11-29T20:00:00Z"
+    },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-      "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-11-29T07:19:21Z"
+      "published": "2026-11-29T17:36:28Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-11-29T14:47:03Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Switzerland votes to ease strict arms export rules",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-11-29T14:09:46Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-11-29T10:50:34Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+      "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-11-29T05:44:25Z"
     },
     {
       "source": "BBC Global News",
@@ -24,22 +74,22 @@
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Google halts 'illegal construction' of Belgian AI data centre",
-      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-11-29T02:28:05Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
       "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
       "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
       "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
       "published": "2026-11-29T02:17:31Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
+      "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-11-29T02:00:28Z"
     },
     {
       "source": "BBC World",
@@ -52,36 +102,6 @@
       "published": "2026-11-28T23:14:55Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-      "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-11-28T19:54:16Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-11-28T18:01:05Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-11-28T16:53:20Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "The Happy Pod: Why birdwatching is good for the brain",
@@ -90,16 +110,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pq8lhl.mp3",
       "duration": 26,
       "published": "2026-11-28T12:00:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-11-28T10:34:58Z"
     },
     {
       "source": "BBC Global News",
@@ -170,16 +180,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppz1cj.mp3",
       "duration": 30,
       "published": "2026-11-26T05:34:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "US announces new tariffs on China and other countries",
-      "summary": "The US has announced a fresh raft of tariffs as Donald Trump pushes ahead with his signature trade policy. The new taxes charged on imports to America are set to hit many of the country's biggest trading partners, including China, the EU,…",
-      "link": "http://www.bbc.co.uk/programmes/p0ppwqrn",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppwplz.mp3",
-      "duration": 30,
-      "published": "2026-11-25T16:47:00Z"
     },
     {
       "source": "MIT Technology Review",
