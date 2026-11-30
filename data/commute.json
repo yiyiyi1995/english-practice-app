@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-11-29T20:38:01.383091Z",
+  "updated_at": "2026-11-30T08:34:38.062853Z",
   "items": [
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Brazil legend Neymar passes 500 career goals",
+      "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-11-30T08:07:46Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Kim Jong Un to visit China, says state media",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-11-30T06:37:43Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-11-30T06:29:34Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-11-30T06:03:19Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Spain's right-wing parties claim election victory",
+      "summary": "Spain's conservative People's Party and far-right Vox parties have won big in the snap election, paving the way for the most right-wing administration since the end of the Franco dictatorship. Socialist PM Pedro Sánchez concedes defeat. Al…",
+      "link": "http://www.bbc.co.uk/programmes/p0pqks2q",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqks0q.mp3",
+      "duration": 27,
+      "published": "2026-11-30T05:26:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Musetti leads Italy to fourth straight Davis Cup",
+      "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-11-29T23:53:23Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-11-29T21:00:57Z"
+    },
     {
       "source": "BBC Global News",
       "kind": "news",
@@ -32,36 +102,6 @@
       "published": "2026-11-29T14:47:03Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-11-29T14:09:46Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
-      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-11-29T10:50:34Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
-      "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-11-29T05:44:25Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Dozens killed in government airstrikes in Myanmar",
@@ -70,36 +110,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqgb3b.mp3",
       "duration": 25,
       "published": "2026-11-29T04:30:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-11-29T02:17:31Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
-      "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-11-29T02:00:28Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-11-28T23:14:55Z"
     },
     {
       "source": "BBC Global News",
@@ -170,16 +180,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppzxv4.mp3",
       "duration": 7,
       "published": "2026-11-26T09:31:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Trump approves Elon Musk's plan for data centres in space",
-      "summary": "The Trump Administration has approved Elon Musk's plan to launch one million SpaceX satellites into space for AI data centres which will function using solar power. Also: At least thirty people have been killed in the Egyptian capital, Cai…",
-      "link": "http://www.bbc.co.uk/programmes/p0ppz1kd",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ppz1cj.mp3",
-      "duration": 30,
-      "published": "2026-11-26T05:34:00Z"
     },
     {
       "source": "MIT Technology Review",
