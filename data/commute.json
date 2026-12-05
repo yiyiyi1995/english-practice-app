@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-04T20:55:55.294083Z",
+  "updated_at": "2026-12-05T07:56:26.489088Z",
   "items": [
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-05T06:57:02Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-05T06:05:38Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+      "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-05T05:25:10Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-05T03:57:42Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Ex-Trump adviser John Bolton jailed",
+      "summary": "The former US national security adviser, John Bolton, has been sentenced to six months in prison for mishandling classified information related to his time in office during Donald Trump's first term. Mr Bolton - who has since become a fier…",
+      "link": "http://www.bbc.co.uk/programmes/p0prm60c",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prm5x6.mp3",
+      "duration": 28,
+      "published": "2026-12-05T03:49:00Z"
+    },
     {
       "source": "BBC World",
       "kind": "news",
@@ -9,7 +59,27 @@
       "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-04T20:13:49Z"
+      "published": "2026-12-05T03:48:08Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-05T03:44:06Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+      "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-05T01:42:21Z"
     },
     {
       "source": "BBC World",
@@ -20,46 +90,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-04T19:02:19Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-04T18:34:47Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-04T18:33:59Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-04T18:24:10Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-04T18:19:52Z"
     },
     {
       "source": "BBC Global News",
@@ -82,26 +112,6 @@
       "published": "2026-12-04T16:00:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
-      "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-04T14:55:25Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Second US judge blocks Trump's plan to build giant arch",
-      "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
-      "link": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-04T14:05:34Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Jensen Huang gets fierce public grilling in Congress",
@@ -110,6 +120,16 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prdw9n.mp3",
       "duration": 27,
       "published": "2026-12-04T05:15:00Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-04T00:00:00Z"
     },
     {
       "source": "BBC Global News",
@@ -212,16 +232,6 @@
       "published": "2026-12-02T20:00:00Z"
     },
     {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "link": "https://openai.com/business/customer-stories/leave-a-nest",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-02T20:00:00Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "US concerned Ukraine war threat is growing",
@@ -290,16 +300,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-01T10:25:16Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "US judge halts firing squad execution of army killer",
-      "summary": "A federal judge has temporarily halted the execution of a former US army major convicted of murdering 13 people at Fort Hood in Texas in 2009. Nidal Hasan was due to be executed by firing squad on Thursday, in what would have been the firs…",
-      "link": "http://www.bbc.co.uk/programmes/p0pqqm0q",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pqqm0b.mp3",
-      "duration": 26,
-      "published": "2026-12-01T05:25:00Z"
     },
     {
       "source": "MIT Technology Review",
