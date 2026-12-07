@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-06T20:38:03.391038Z",
+  "updated_at": "2026-12-07T08:25:24.658001Z",
   "items": [
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-07T07:41:57Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-07T07:39:15Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+      "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-07T07:27:16Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Eisenkot announces new government to oust Netanyahu",
+      "summary": "Israel's opposition leader, Gadi Eisenkot, has announced he's forming the next government after weeks of negotiations in the wake of October's inconclusive election. In a televised address, Mr Eisenkot described it as an emergency administ…",
+      "link": "http://www.bbc.co.uk/programmes/p0prvtxp",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prvtvt.mp3",
+      "duration": 31,
+      "published": "2026-12-07T05:21:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-07T04:25:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-07T01:32:32Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-07T00:45:21Z"
+    },
     {
       "source": "BBC Global News",
       "kind": "news",
@@ -10,46 +80,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prgypq.mp3",
       "duration": 28,
       "published": "2026-12-06T20:00:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Gambian president wins third term in tight election",
-      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-      "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-06T18:53:33Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-06T18:02:44Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
-      "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-06T17:18:09Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-      "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-06T17:18:08Z"
     },
     {
       "source": "BBC World",
@@ -70,26 +100,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-06T16:45:33Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-06T12:17:02Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-06T10:51:18Z"
     },
     {
       "source": "BBC Global News",
@@ -250,16 +260,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-03T08:00:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Execution of US Army mass shooter set to proceed",
-      "summary": "A US appeals court has allowed the Fort Hood shooter's firing squad execution to go ahead, reversing a previous decision. Nidal Hasan's lawyers say they will appeal to the Supreme Court to intervene. Also: Nvidia's top lawyer contradicts J…",
-      "link": "http://www.bbc.co.uk/programmes/p0pr5k7w",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr5jzp.mp3",
-      "duration": 30,
-      "published": "2026-12-03T05:37:00Z"
     },
     {
       "source": "MIT Technology Review",
