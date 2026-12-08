@@ -1,35 +1,135 @@
 {
-  "updated_at": "2026-12-08T02:11:58.961582Z",
+  "updated_at": "2026-12-08T18:39:38.704115Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "summary": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-07T21:16:30Z"
+      "published": "2026-12-08T18:23:44Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-      "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-07T20:59:09Z"
+      "published": "2026-12-08T17:54:28Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-07T20:04:54Z"
+      "published": "2026-12-08T17:47:05Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-08T17:18:43Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile…",
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-08T17:00:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-08T16:56:50Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Germany gets first far-right state premier since WW2",
+      "summary": "The German Chancellor Friedrich Merz has described the election of an AfD leader in the eastern state of Saxony-Anhalt as a profound turning point for Germany. It's the first time the far-right has won control of a regional government sinc…",
+      "link": "http://www.bbc.co.uk/programmes/p0ps52pp",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps4xnt.mp3",
+      "duration": 26,
+      "published": "2026-12-08T16:30:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-08T15:59:24Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+      "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-08T15:16:32Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-08T08:00:00Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "NASA publishes 'magical' first images from new telescope",
+      "summary": "NASA has released the first images from its new space telescope, mapping everything from far-flung galaxies to exploding stars. The pictures - described as \"nothing short of magical\" - allow us to see more of the Universe than ever before.…",
+      "link": "http://www.bbc.co.uk/programmes/p0ps164l",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps15m2.mp3",
+      "duration": 29,
+      "published": "2026-12-08T05:53:00Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-08T05:00:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "North Koreans told to use app to donate for warships",
+      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-08T04:19:33Z"
     },
     {
       "source": "MIT Technology Review",
@@ -42,16 +142,6 @@
       "published": "2026-12-07T18:28:21Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Belgian murderer swaps clothes with daughter to escape prison",
-      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-      "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-07T17:08:23Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Global battery giant suffers cyber attack",
@@ -60,46 +150,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pryv8h.mp3",
       "duration": 25,
       "published": "2026-12-07T16:05:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-07T15:21:07Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-      "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
-      "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-07T13:43:25Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-07T13:10:26Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-07T11:28:46Z"
     },
     {
       "source": "MIT Technology Review",
@@ -172,16 +222,6 @@
       "published": "2026-12-05T03:49:00Z"
     },
     {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Five killed in explosion at Russian nuclear facility",
-      "summary": "Russia says a fire that killed five people at the nuclear centre in Sarov - 400 kilometres east of Moscow - was caused by an explosion. A statement by the Federal Nuclear Centre said the blast was caused by a powder charge that had \"sponta…",
-      "link": "http://www.bbc.co.uk/programmes/p0prjdxx",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prj8wk.mp3",
-      "duration": 30,
-      "published": "2026-12-04T16:08:00Z"
-    },
-    {
       "source": "OpenAI News",
       "kind": "ai",
       "title": "Expanding AI access for California’s public servants",
@@ -190,16 +230,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-04T16:00:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Jensen Huang gets fierce public grilling in Congress",
-      "summary": "The Nvidia CEO Jensen Huang has been accused of endangering national security during a fierce grilling on Capitol Hill. He denied his company had knowingly sold restricted AI chips to companies planning to divert them to China, but acknowl…",
-      "link": "http://www.bbc.co.uk/programmes/p0prdwhz",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prdw9n.mp3",
-      "duration": 27,
-      "published": "2026-12-04T05:15:00Z"
     },
     {
       "source": "OpenAI News",
@@ -227,16 +257,6 @@
       "title": "Building for two complementary modes of AI work",
       "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies…",
       "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-03T14:00:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "link": "https://openai.com/business/customer-stories/intuit",
       "audio": "",
       "duration": 0,
       "published": "2026-12-03T14:00:00Z"
@@ -272,16 +292,6 @@
       "published": "2026-12-03T09:58:00Z"
     },
     {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "link": "https://openai.com/business/customer-stories/pillsbury",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-03T08:00:00Z"
-    },
-    {
       "source": "MIT Technology Review",
       "kind": "ai",
       "title": "Building the next cognitive network",
@@ -310,16 +320,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-01T12:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI a…",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-01T10:25:16Z"
     },
     {
       "source": "Practical AI",
