@@ -1,35 +1,115 @@
 {
-  "updated_at": "2026-12-07T08:25:24.658001Z",
+  "updated_at": "2026-12-08T02:11:58.961582Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Zelensky warns UK that Russia 'hates you'",
-      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-      "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-07T07:41:57Z"
+      "published": "2026-12-07T21:16:30Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+      "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-07T20:59:09Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-07T20:04:54Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly di…",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-07T18:28:21Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+      "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-07T17:08:23Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Global battery giant suffers cyber attack",
+      "summary": "The South Korean battery maker, LG Energy Solution, has been restarting some of its operations, a day after suffering a suspected ransomware attack; production has resumed at seven of its 15 global factories; the company is one of the bigg…",
+      "link": "http://www.bbc.co.uk/programmes/p0pryx8k",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pryv8h.mp3",
+      "duration": 25,
+      "published": "2026-12-07T16:05:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-07T15:21:07Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-07T13:43:25Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-07T13:10:26Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
       "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
       "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-07T07:39:15Z"
+      "published": "2026-12-07T11:28:46Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-      "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday.…",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-07T07:27:16Z"
+      "published": "2026-12-07T11:21:08Z"
     },
     {
       "source": "BBC Global News",
@@ -42,36 +122,6 @@
       "published": "2026-12-07T05:21:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-07T04:25:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-07T01:32:32Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-07T00:45:21Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "The Global Story: The journalist who took on Rodrigo Duterte",
@@ -80,26 +130,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prgypq.mp3",
       "duration": 28,
       "published": "2026-12-06T20:00:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-06T16:45:42Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-06T16:45:33Z"
     },
     {
       "source": "BBC Global News",
@@ -180,16 +210,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-04T00:00:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "This year's El Niño weather pattern strongest ever",
-      "summary": "The World Meteorological Organisation has warned that the strongest El Niño weather phenomenon ever recorded is expected to intensify even further in the coming weeks. The UN body says El Niño is already being linked to floods and droughts…",
-      "link": "http://www.bbc.co.uk/programmes/p0pr95bg",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr9461.mp3",
-      "duration": 29,
-      "published": "2026-12-03T16:32:00Z"
     },
     {
       "source": "MIT Technology Review",
@@ -300,26 +320,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-01T10:25:16Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the Un…",
-      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-11-30T18:19:07Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mat…",
-      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-11-30T16:40:30Z"
     },
     {
       "source": "Practical AI",
