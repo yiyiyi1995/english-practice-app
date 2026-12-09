@@ -1,45 +1,95 @@
 {
-  "updated_at": "2026-12-08T18:39:38.704115Z",
+  "updated_at": "2026-12-09T11:35:03.336637Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "summary": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-08T18:23:44Z"
+      "published": "2026-12-09T11:01:36Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-09T10:33:42Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-09T09:49:37Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-09T07:55:55Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-09T05:54:58Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Chinese executive accused of smuggling Nvidia chips to China",
+      "summary": "The US Justice Department says it has charged an executive working for the Singaporean firm Megaspeed with conspiring to divert Nvidia chips to China. Shuwei Shao is accused, alongside two other men, of breaching US export control laws. Th…",
+      "link": "http://www.bbc.co.uk/programmes/p0ps76x2",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps76k5.mp3",
+      "duration": 28,
+      "published": "2026-12-09T05:34:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-08T19:15:56Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
       "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
       "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-08T17:54:28Z"
+      "published": "2026-12-08T18:58:15Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-08T17:47:05Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-      "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-08T17:18:43Z"
+      "published": "2026-12-08T18:00:00Z"
     },
     {
       "source": "MIT Technology Review",
@@ -72,26 +122,6 @@
       "published": "2026-12-08T16:30:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-08T15:59:24Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-      "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
-      "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-08T15:16:32Z"
-    },
-    {
       "source": "OpenAI News",
       "kind": "ai",
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
@@ -120,16 +150,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-08T05:00:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "North Koreans told to use app to donate for warships",
-      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-08T04:19:33Z"
     },
     {
       "source": "MIT Technology Review",
@@ -212,16 +232,6 @@
       "published": "2026-12-05T09:00:00Z"
     },
     {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Ex-Trump adviser John Bolton jailed",
-      "summary": "The former US national security adviser, John Bolton, has been sentenced to six months in prison for mishandling classified information related to his time in office during Donald Trump's first term. Mr Bolton - who has since become a fier…",
-      "link": "http://www.bbc.co.uk/programmes/p0prm60c",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prm5x6.mp3",
-      "duration": 28,
-      "published": "2026-12-05T03:49:00Z"
-    },
-    {
       "source": "OpenAI News",
       "kind": "ai",
       "title": "Expanding AI access for California’s public servants",
@@ -260,16 +270,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-03T14:00:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "How we measure alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "link": "https://openai.com/index/how-we-measure-alignment",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-03T12:00:00Z"
     },
     {
       "source": "Practical AI",
