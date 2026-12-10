@@ -1,25 +1,115 @@
 {
-  "updated_at": "2026-12-09T11:35:03.336637Z",
+  "updated_at": "2026-12-10T03:13:52.636996Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "TikTok first company to be fined under Australia's social media ban",
-      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+      "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-09T11:01:36Z"
+      "published": "2026-12-09T21:41:34Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-09T10:33:42Z"
+      "published": "2026-12-09T21:02:37Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-09T19:29:10Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+      "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-09T19:25:51Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-09T18:00:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+      "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-09T16:15:16Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "An impromptu public holiday takes place in Iran",
+      "summary": "Schools and universities, government offices and public facilities across Iran have been closed for the day in an impromptu shutdown declared by the government to save energy. Iran, hit by sanctions, says its severe natural gas shortages h…",
+      "link": "http://www.bbc.co.uk/programmes/p0psbqfn",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psbnyg.mp3",
+      "duration": 27,
+      "published": "2026-12-09T16:08:00Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-09T16:00:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+      "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-09T15:45:58Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its l…",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-09T14:54:05Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "Fraud prevention as a catalyst for growth",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants…",
+      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-09T14:22:13Z"
     },
     {
       "source": "BBC World",
@@ -29,7 +119,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-09T09:49:37Z"
+      "published": "2026-12-09T13:08:04Z"
     },
     {
       "source": "BBC World",
@@ -39,17 +129,17 @@
       "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-09T07:55:55Z"
+      "published": "2026-12-09T12:49:43Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-      "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "How much water and electricity does AI use?",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-09T05:54:58Z"
+      "published": "2026-12-09T09:00:00Z"
     },
     {
       "source": "BBC Global News",
@@ -60,26 +150,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps76k5.mp3",
       "duration": 28,
       "published": "2026-12-09T05:34:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-      "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-08T19:15:56Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-08T18:58:15Z"
     },
     {
       "source": "OpenAI News",
@@ -100,16 +170,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-08T17:00:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-08T16:56:50Z"
     },
     {
       "source": "BBC Global News",
@@ -212,46 +272,6 @@
       "published": "2026-12-06T03:50:00Z"
     },
     {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "The Happy Pod: Alone for the holidays? Have lunch with 'Mrs Christmas'",
-      "summary": "In 2007, Gloria Stewart started the \"Home Alone At Christmas\" lunches, because she was worried about elderly people spending the holiday on their own. Every year since, hundreds of strangers have come together to enjoy a free meal and grea…",
-      "link": "http://www.bbc.co.uk/programmes/p0prhpss",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prhnbf.mp3",
-      "duration": 26,
-      "published": "2026-12-05T12:00:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-05T09:00:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-04T16:00:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-04T00:00:00Z"
-    },
-    {
       "source": "MIT Technology Review",
       "kind": "ai",
       "title": "Rethinking governance for AI at scale",
@@ -300,26 +320,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-01T15:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "Securing the enterprise with AI detection and response",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look…",
-      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-01T13:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI…",
-      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-01T12:00:00Z"
     },
     {
       "source": "Practical AI",
