@@ -1,45 +1,165 @@
 {
-  "updated_at": "2026-12-10T03:13:52.636996Z",
+  "updated_at": "2026-12-10T22:56:37.716644Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-      "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-09T21:41:34Z"
+      "published": "2026-12-10T21:51:00Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-      "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+      "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-09T21:02:37Z"
+      "published": "2026-12-10T21:05:53Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-      "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "summary": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-09T19:29:10Z"
+      "published": "2026-12-10T19:28:58Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-      "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+      "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-09T19:25:51Z"
+      "published": "2026-12-10T19:23:11Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+      "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-10T18:01:01Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-10T17:31:39Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "2027 is predicted to be hottest year on record",
+      "summary": "Britain's national weather service says that next year is almost certain to be the hottest ever recorded globally. The Met Office is predicting that average temperatures will reach one point seven (1.7) degrees Celsius above pre- industria…",
+      "link": "http://www.bbc.co.uk/programmes/p0psjx8c",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psjtv8.mp3",
+      "duration": 27,
+      "published": "2026-12-10T15:36:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-10T15:21:37Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Investing in San Francisco",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-10T15:00:00Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-10T14:00:00Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Additional privacy information for Australian users",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-10T12:00:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-10T11:20:41Z"
+    },
+    {
+      "source": "BBC 6 Minute English",
+      "kind": "learning",
+      "title": "The future of Vietnam’s coffee",
+      "summary": "How many coffees have you had today? We do of course love a cup of tea in the UK, but many of us also like to drink coffee... in fact, some of us actually prefer it! But do you know where the coffee you drink is grown? Climate change is ha…",
+      "link": "http://www.bbc.co.uk/programmes/p0psgn8p",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psghlz.mp3",
+      "duration": 7,
+      "published": "2026-12-10T10:20:00Z"
+    },
+    {
+      "source": "Practical AI",
+      "kind": "ai",
+      "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+      "summary": "How do you bring AI agents into enterprise workflows without creating new security risks or losing control? Chris is joined by Brendon Ford, Head of Product at SuiteFiles, to discuss the challenges of integrating agentic AI into enterprise…",
+      "link": "https://share.transistor.fm/s/0c5ed172",
+      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/0c5ed172/d96f8855.mp3",
+      "duration": 46,
+      "published": "2026-12-10T10:00:00Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-10T08:00:00Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Nvidia cuts Jensen Huang's salary to $1",
+      "summary": "Nvidia's embattled CEO Jensen Huang has agreed to an annual base salary of just one US dollar - down from his previous salary of $1.5m. The chip giant said Mr Huang forfeited $189m in stock when he resigned last month, after his extramarit…",
+      "link": "http://www.bbc.co.uk/programmes/p0psfdyc",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psfdqq.mp3",
+      "duration": 28,
+      "published": "2026-12-10T05:39:00Z"
     },
     {
       "source": "OpenAI News",
@@ -50,16 +170,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-09T18:00:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Elephant grave offers rare glimpse into life of early humans",
-      "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
-      "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-09T16:15:16Z"
     },
     {
       "source": "BBC Global News",
@@ -82,16 +192,6 @@
       "published": "2026-12-09T16:00:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-      "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-09T15:45:58Z"
-    },
-    {
       "source": "MIT Technology Review",
       "kind": "ai",
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -112,36 +212,6 @@
       "published": "2026-12-09T14:22:13Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-      "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-09T13:08:04Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-09T12:49:43Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "How much water and electricity does AI use?",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-09T09:00:00Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Chinese executive accused of smuggling Nvidia chips to China",
@@ -150,16 +220,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps76k5.mp3",
       "duration": 28,
       "published": "2026-12-09T05:34:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-08T18:00:00Z"
     },
     {
       "source": "MIT Technology Review",
@@ -182,16 +242,6 @@
       "published": "2026-12-08T16:30:00Z"
     },
     {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-08T08:00:00Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "NASA publishes 'magical' first images from new telescope",
@@ -200,16 +250,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps15m2.mp3",
       "duration": 29,
       "published": "2026-12-08T05:53:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-08T05:00:00Z"
     },
     {
       "source": "MIT Technology Review",
@@ -250,26 +290,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prvtvt.mp3",
       "duration": 31,
       "published": "2026-12-07T05:21:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "The Global Story: The journalist who took on Rodrigo Duterte",
-      "summary": "Maria Ressa, the journalist and Nobel prize winner, has never been afraid to stand up to power. As former Philippine President Rodrigo Duterte begins his trial at the International Criminal Court this week, we speak to Ressa about her figh…",
-      "link": "http://www.bbc.co.uk/programmes/p0prgyxf",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prgypq.mp3",
-      "duration": 28,
-      "published": "2026-12-06T20:00:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "US military executes Fort Hood killer by firing squad",
-      "summary": "The US military has executed Nidal Hasan by firing squad at the Fort Hood base, where he killed 13 people. Survivors of the mass shooting described it as a moment of closure. Also: Pakistan's army fights separatist rebels to free hostages…",
-      "link": "http://www.bbc.co.uk/programmes/p0prr3vv",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prr3rh.mp3",
-      "duration": 30,
-      "published": "2026-12-06T03:50:00Z"
     },
     {
       "source": "MIT Technology Review",
@@ -440,26 +460,6 @@
       "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/9a42098b/0357dcc1.mp3",
       "duration": 45,
       "published": "2026-10-22T09:00:00Z"
-    },
-    {
-      "source": "Practical AI",
-      "kind": "ai",
-      "title": "Is Education Failing our Students in this AI-Driven World?",
-      "summary": "Schools and universities are failing to adapt to our modern world, in which AI is becoming increasingly pervasive in all aspects of life and work. In fact, AI may be changing what should be considered foundational knowledge that all studen…",
-      "link": "https://share.transistor.fm/s/4f81adfa",
-      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/4f81adfa/85758bdc.mp3",
-      "duration": 44,
-      "published": "2026-10-15T13:32:00Z"
-    },
-    {
-      "source": "BBC 6 Minute English",
-      "kind": "learning",
-      "title": "Why has gold got so expensive?",
-      "summary": "Many of us own jewellery or other items that are gold coloured, but do you own anything that is made from real gold? Gold is a precious metal, which means that there is a limited supply in the world. This not only makes it expensive, but a…",
-      "link": "http://www.bbc.co.uk/programmes/p0pgs2w6",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pgs15w.mp3",
-      "duration": 7,
-      "published": "2026-10-15T09:24:00Z"
     }
   ]
 }
