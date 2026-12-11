@@ -1,45 +1,85 @@
 {
-  "updated_at": "2026-12-10T22:56:37.716644Z",
+  "updated_at": "2026-12-11T15:16:38.996503Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-11T15:11:21Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-11T14:22:47Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-11T12:32:25Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
       "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-10T21:51:00Z"
+      "published": "2026-12-11T11:40:39Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-10T21:05:53Z"
+      "published": "2026-12-11T08:02:42Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Eisenkot ousts Netanyahu as Israeli PM",
+      "summary": "The former Chief of Staff of the Israel Defense Forces, Gadi Eisenkot, has been sworn in as the country's new prime minister. He has vowed to govern for all Israelis and ensure security in the country. Mr Eisenkot's backers are celebrating…",
+      "link": "http://www.bbc.co.uk/programmes/p0psnwbs",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psnkgn.mp3",
+      "duration": 28,
+      "published": "2026-12-11T06:02:00Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "summary": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-10T19:28:58Z"
+      "published": "2026-12-11T04:17:38Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
-      "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-10T19:23:11Z"
+      "published": "2026-12-11T00:42:04Z"
     },
     {
       "source": "BBC World",
@@ -52,16 +92,6 @@
       "published": "2026-12-10T18:01:01Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-10T17:31:39Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "2027 is predicted to be hottest year on record",
@@ -70,16 +100,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psjtv8.mp3",
       "duration": 27,
       "published": "2026-12-10T15:36:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-10T15:21:37Z"
     },
     {
       "source": "OpenAI News",
@@ -110,16 +130,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-10T12:00:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-10T11:20:41Z"
     },
     {
       "source": "BBC 6 Minute English",
@@ -280,16 +290,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-07T11:21:08Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Eisenkot announces new government to oust Netanyahu",
-      "summary": "Israel's opposition leader, Gadi Eisenkot, has announced he's forming the next government after weeks of negotiations in the wake of October's inconclusive election. In a televised address, Mr Eisenkot described it as an emergency administ…",
-      "link": "http://www.bbc.co.uk/programmes/p0prvtxp",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0prvtvt.mp3",
-      "duration": 31,
-      "published": "2026-12-07T05:21:00Z"
     },
     {
       "source": "MIT Technology Review",
