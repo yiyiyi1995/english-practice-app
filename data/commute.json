@@ -1,55 +1,125 @@
 {
-  "updated_at": "2026-12-11T15:16:38.996503Z",
+  "updated_at": "2026-12-12T09:42:13.611032Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "summary": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
-      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-11T15:11:21Z"
+      "published": "2026-12-12T07:42:08Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-      "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
-      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-11T14:22:47Z"
+      "published": "2026-12-12T07:37:42Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-      "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-11T12:32:25Z"
+      "published": "2026-12-12T06:02:14Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Are planned festive ceasefires in Ukraine just a gesture?",
+      "summary": "President Trump announces a proposed Russia-Ukraine truce period over Christmas and New Year - but will it lead to anything more? Experts say a holiday truce is unlikely to be honoured or result in a lasting peace. Also: US gunman kills on…",
+      "link": "http://www.bbc.co.uk/programmes/p0psvfxb",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psvfq4.mp3",
+      "duration": 28,
+      "published": "2026-12-12T04:38:00Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-11T11:40:39Z"
+      "published": "2026-12-12T03:54:14Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-11T08:02:42Z"
+      "published": "2026-12-12T01:25:30Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+      "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-11T19:32:10Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-11T19:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "Why dim software factories are the way forward",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mind…",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-11T18:23:07Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor.",
+      "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-11T17:48:41Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-11T17:03:26Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Passport hacker: 'I wanted to expose security risk'",
+      "summary": "Nigeria confirms its border control system was breached last year, after a hacker said he'd managed to obtain the passport details and visa applications of millions of people, including those of royals and politicians. Also: Ukraine's inte…",
+      "link": "http://www.bbc.co.uk/programmes/p0psrxh3",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psrvm5.mp3",
+      "duration": 27,
+      "published": "2026-12-11T16:16:00Z"
     },
     {
       "source": "BBC Global News",
@@ -62,34 +132,14 @@
       "published": "2026-12-11T06:02:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-11T04:17:38Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-11T00:42:04Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
-      "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-10T18:01:01Z"
+      "published": "2026-12-11T00:00:00Z"
     },
     {
       "source": "BBC Global News",
@@ -172,16 +222,6 @@
       "published": "2026-12-10T05:39:00Z"
     },
     {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-09T18:00:00Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "An impromptu public holiday takes place in Iran",
@@ -190,16 +230,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psbnyg.mp3",
       "duration": 27,
       "published": "2026-12-09T16:08:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-09T16:00:00Z"
     },
     {
       "source": "MIT Technology Review",
@@ -252,16 +282,6 @@
       "published": "2026-12-08T16:30:00Z"
     },
     {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "NASA publishes 'magical' first images from new telescope",
-      "summary": "NASA has released the first images from its new space telescope, mapping everything from far-flung galaxies to exploding stars. The pictures - described as \"nothing short of magical\" - allow us to see more of the Universe than ever before.…",
-      "link": "http://www.bbc.co.uk/programmes/p0ps164l",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ps15m2.mp3",
-      "duration": 29,
-      "published": "2026-12-08T05:53:00Z"
-    },
-    {
       "source": "MIT Technology Review",
       "kind": "ai",
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -270,16 +290,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-07T18:28:21Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Global battery giant suffers cyber attack",
-      "summary": "The South Korean battery maker, LG Energy Solution, has been restarting some of its operations, a day after suffering a suspected ransomware attack; production has resumed at seven of its 15 global factories; the company is one of the bigg…",
-      "link": "http://www.bbc.co.uk/programmes/p0pryx8k",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pryv8h.mp3",
-      "duration": 25,
-      "published": "2026-12-07T16:05:00Z"
     },
     {
       "source": "MIT Technology Review",
@@ -330,16 +340,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pr6j7k.mp3",
       "duration": 6,
       "published": "2026-12-03T09:58:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "Building the next cognitive network",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management.…",
-      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-01T15:00:00Z"
     },
     {
       "source": "Practical AI",
