@@ -1,25 +1,105 @@
 {
-  "updated_at": "2026-12-13T21:49:10.030358Z",
+  "updated_at": "2026-12-14T14:21:06.084266Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-13T20:59:41Z"
+      "published": "2026-12-14T14:14:09Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Journey drummer Deen Castronovo dies aged 62",
-      "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-      "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-13T20:10:42Z"
+      "published": "2026-12-14T14:11:36Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+      "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-14T12:38:03Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+      "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-14T12:36:25Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+      "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+      "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-14T10:55:44Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview…",
+      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-14T10:00:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-14T09:43:56Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Burnham says he will call out Putin if he joins G20 via video",
+      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-14T09:15:49Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-14T06:57:45Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "World leaders gathering in Florida ahead of G20 summit",
+      "summary": "World leaders are gathering in Florida ahead of a G20 summit that's likely to be dominated by tensions over Russia's war with Ukraine. President Zelensky has not been invited to the event at Donald Trump's private golf resort in Miami, but…",
+      "link": "http://www.bbc.co.uk/programmes/p0pt39jq",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt398s.mp3",
+      "duration": 29,
+      "published": "2026-12-14T05:31:00Z"
     },
     {
       "source": "BBC Global News",
@@ -32,56 +112,6 @@
       "published": "2026-12-13T20:00:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-13T19:22:18Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-      "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-13T19:02:42Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "TV actor Lee Majors dies aged 87",
-      "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-13T16:43:12Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-      "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-13T11:33:40Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-      "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-13T10:38:08Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Serbia in mourning after deadly explosion at weapons factory",
@@ -90,16 +120,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pszjm0.mp3",
       "duration": 27,
       "published": "2026-12-13T04:38:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-13T03:36:30Z"
     },
     {
       "source": "BBC Global News",
@@ -242,16 +262,6 @@
       "published": "2026-12-10T08:00:00Z"
     },
     {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Nvidia cuts Jensen Huang's salary to $1",
-      "summary": "Nvidia's embattled CEO Jensen Huang has agreed to an annual base salary of just one US dollar - down from his previous salary of $1.5m. The chip giant said Mr Huang forfeited $189m in stock when he resigned last month, after his extramarit…",
-      "link": "http://www.bbc.co.uk/programmes/p0psfdyc",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psfdqq.mp3",
-      "duration": 28,
-      "published": "2026-12-10T05:39:00Z"
-    },
-    {
       "source": "MIT Technology Review",
       "kind": "ai",
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -307,16 +317,6 @@
       "title": "Rethinking governance for AI at scale",
       "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine dis…",
       "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-03T14:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "Building for two complementary modes of AI work",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies…",
-      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
       "audio": "",
       "duration": 0,
       "published": "2026-12-03T14:00:00Z"
