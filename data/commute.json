@@ -1,55 +1,165 @@
 {
-  "updated_at": "2026-12-14T14:21:06.084266Z",
+  "updated_at": "2026-12-15T14:01:52.326937Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "title": "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
+      "summary": "The exchange will take place in Belarus on Tuesday and Wednesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-14T14:14:09Z"
+      "published": "2026-12-15T13:18:32Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-      "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+      "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-14T14:11:36Z"
+      "published": "2026-12-15T11:32:52Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-      "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
-      "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "title": "Top court asks for Air India crash report to be submitted confidentially",
+      "summary": "Global standards on aircraft accident investigations require countries to make reports public.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-14T12:38:03Z"
+      "published": "2026-12-15T11:29:12Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-      "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+      "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-14T12:36:25Z"
+      "published": "2026-12-15T11:21:45Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
-      "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
-      "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-14T10:55:44Z"
+      "published": "2026-12-15T11:00:17Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-15T10:24:52Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-15T08:47:52Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Ea…",
+      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-15T08:24:23Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+      "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-15T07:53:41Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "G20 summit overshadowed by Putin video call",
+      "summary": "President Trump defends Vladimir Putin’s video appearance at the G20 summit saying \"it takes two to tango\" to end the war in Ukraine. Earlier at the gathering of world leaders in Miami, Putin used his address to deny that Russia had invade…",
+      "link": "http://www.bbc.co.uk/programmes/p0pt9dlf",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt94hq.mp3",
+      "duration": 26,
+      "published": "2026-12-15T06:00:00Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-14T20:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "We might be easier to clone than we think",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (…",
+      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-14T18:07:49Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Meet Skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "link": "https://openai.com/index/meet-skydive",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-14T18:00:00Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-14T18:00:00Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Woman drugged and raped by husband speaks to BBC",
+      "summary": "The woman at the centre of a landmark rape trial in the UK has told the BBC she believes what happened to her could happen to anyone. Over a 13-year period, Joanne Young’s husband, Philip Young, drugged her, raped her and arranged for stra…",
+      "link": "http://www.bbc.co.uk/programmes/p0pt6rqt",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt6pnc.mp3",
+      "duration": 26,
+      "published": "2026-12-14T16:41:00Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-14T12:00:00Z"
     },
     {
       "source": "MIT Technology Review",
@@ -62,36 +172,6 @@
       "published": "2026-12-14T10:00:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-14T09:43:56Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Burnham says he will call out Putin if he joins G20 via video",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-14T09:15:49Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Race to find survivors as dozens feared trapped in India coal mine",
-      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-      "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-14T06:57:45Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "World leaders gathering in Florida ahead of G20 summit",
@@ -100,6 +180,26 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt398s.mp3",
       "duration": 29,
       "published": "2026-12-14T05:31:00Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-14T00:00:00Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-14T00:00:00Z"
     },
     {
       "source": "BBC Global News",
@@ -142,16 +242,6 @@
       "published": "2026-12-12T04:38:00Z"
     },
     {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-11T19:00:00Z"
-    },
-    {
       "source": "MIT Technology Review",
       "kind": "ai",
       "title": "Why dim software factories are the way forward",
@@ -172,66 +262,6 @@
       "published": "2026-12-11T16:16:00Z"
     },
     {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Eisenkot ousts Netanyahu as Israeli PM",
-      "summary": "The former Chief of Staff of the Israel Defense Forces, Gadi Eisenkot, has been sworn in as the country's new prime minister. He has vowed to govern for all Israelis and ensure security in the country. Mr Eisenkot's backers are celebrating…",
-      "link": "http://www.bbc.co.uk/programmes/p0psnwbs",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psnkgn.mp3",
-      "duration": 28,
-      "published": "2026-12-11T06:02:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-11T00:00:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "2027 is predicted to be hottest year on record",
-      "summary": "Britain's national weather service says that next year is almost certain to be the hottest ever recorded globally. The Met Office is predicting that average temperatures will reach one point seven (1.7) degrees Celsius above pre- industria…",
-      "link": "http://www.bbc.co.uk/programmes/p0psjx8c",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psjtv8.mp3",
-      "duration": 27,
-      "published": "2026-12-10T15:36:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Investing in San Francisco",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-10T15:00:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Honoring human rights defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-10T14:00:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Additional privacy information for Australian users",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "link": "https://openai.com/policies/au-privacy-information",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-10T12:00:00Z"
-    },
-    {
       "source": "BBC 6 Minute English",
       "kind": "learning",
       "title": "The future of Vietnam’s coffee",
@@ -250,16 +280,6 @@
       "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/0c5ed172/d96f8855.mp3",
       "duration": 46,
       "published": "2026-12-10T10:00:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Reconstructing molecular structures with AI",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-10T08:00:00Z"
     },
     {
       "source": "MIT Technology Review",
@@ -300,26 +320,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-07T18:28:21Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday.…",
-      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-07T11:21:08Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "Rethinking governance for AI at scale",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine dis…",
-      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-03T14:00:00Z"
     },
     {
       "source": "Practical AI",
