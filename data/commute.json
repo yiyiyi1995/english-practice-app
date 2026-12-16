@@ -1,15 +1,125 @@
 {
-  "updated_at": "2026-12-16T08:39:32.365157Z",
+  "updated_at": "2026-12-16T21:09:55.908530Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-16T05:53:15Z"
+      "published": "2026-12-16T20:46:34Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-16T19:26:16Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Florida couple charged after pet raccoon kills baby at nursery",
+      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-16T17:46:06Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-16T17:45:34Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-16T16:54:50Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Hopes fade for Indian miners missing after blast",
+      "summary": "Families of coal miners trapped by an underground blast in a pit in the Indian state of West Bengal on Sunday wait anxiously for news of their loved ones; rescue workers struggle to reach them because of a high level of toxic gases. Multip…",
+      "link": "http://www.bbc.co.uk/programmes/p0ptlgym",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptlfdc.mp3",
+      "duration": 29,
+      "published": "2026-12-16T16:11:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-16T14:22:58Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-16T14:21:56Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by th…",
+      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-16T14:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many…",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-16T13:30:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+      "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+      "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-16T13:27:46Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "Making data security an advantage in the AI era",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptog…",
+      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-16T13:00:00Z"
     },
     {
       "source": "BBC Global News",
@@ -22,64 +132,24 @@
       "published": "2026-12-16T05:44:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-16T01:44:27Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-15T21:32:38Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
-      "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-15T19:32:53Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-15T18:22:58Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-15T18:02:43Z"
+      "published": "2026-12-16T00:00:00Z"
     },
     {
       "source": "OpenAI News",
       "kind": "ai",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "link": "https://openai.com/index/the-judgement-bubble",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-15T18:00:00Z"
+      "published": "2026-12-16T00:00:00Z"
     },
     {
       "source": "OpenAI News",
@@ -92,14 +162,14 @@
       "published": "2026-12-15T18:00:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "link": "https://openai.com/index/the-judgement-bubble",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-15T17:02:38Z"
+      "published": "2026-12-15T18:00:00Z"
     },
     {
       "source": "BBC Global News",
@@ -110,16 +180,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptdd5f.mp3",
       "duration": 31,
       "published": "2026-12-15T15:58:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-15T14:46:47Z"
     },
     {
       "source": "MIT Technology Review",
@@ -162,16 +222,6 @@
       "published": "2026-12-15T06:00:00Z"
     },
     {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-14T20:00:00Z"
-    },
-    {
       "source": "MIT Technology Review",
       "kind": "ai",
       "title": "We might be easier to clone than we think",
@@ -180,16 +230,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-14T18:07:49Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Meet Skydive",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "link": "https://openai.com/index/meet-skydive",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-14T18:00:00Z"
     },
     {
       "source": "BBC Global News",
@@ -242,16 +282,6 @@
       "published": "2026-12-13T04:38:00Z"
     },
     {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "The Happy Pod: Birthday wishes to our baby, from the world",
-      "summary": "Nick and Makena have written to celebrities, royalty, musicians, sporting teams and organisations from across the globe to be part of their son Arlo's first birthday celebrations in January. They are making a time capsule. Also, would you…",
-      "link": "http://www.bbc.co.uk/programmes/p0psrhnh",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0psrh3n.mp3",
-      "duration": 26,
-      "published": "2026-12-12T12:00:00Z"
-    },
-    {
       "source": "MIT Technology Review",
       "kind": "ai",
       "title": "Why dim software factories are the way forward",
@@ -290,36 +320,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-09T14:54:05Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "Fraud prevention as a catalyst for growth",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants…",
-      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-09T14:22:13Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile…",
-      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-08T17:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly di…",
-      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-07T18:28:21Z"
     },
     {
       "source": "Practical AI",
