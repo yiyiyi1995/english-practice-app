@@ -1,6 +1,116 @@
 {
-  "updated_at": "2026-12-17T05:59:54.653448Z",
+  "updated_at": "2026-12-17T13:18:23.684758Z",
   "items": [
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+      "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-17T12:55:51Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-17T12:29:05Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+      "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-17T12:13:04Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-17T11:20:14Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+      "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+      "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-17T10:59:20Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-17T10:58:14Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+      "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-17T10:12:48Z"
+    },
+    {
+      "source": "Practical AI",
+      "kind": "ai",
+      "title": "An AI Agent Walks Into a Bank…",
+      "summary": "Chris Benson studied finance and became an engineer. Aser Blanco studied engineering and became a banker. Get the two of them together on Practical AI and, naturally, they end up talking about shoes. Specifically, how do you give an AI age…",
+      "link": "https://share.transistor.fm/s/687949d4",
+      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/687949d4/fee7ab4b.mp3",
+      "duration": 51,
+      "published": "2026-12-17T10:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate…",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-17T09:40:09Z"
+    },
+    {
+      "source": "BBC 6 Minute English",
+      "kind": "learning",
+      "title": "How to enjoy winter",
+      "summary": "What is your favourite season? Do you prefer it when it's hot, cold, dry or wet? Or perhaps you don't have a winter season where you live! Many people in the UK find the winter months hard, as they don't get as much sunlight as they do in…",
+      "link": "http://www.bbc.co.uk/programmes/p0ptq39n",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptq316.mp3",
+      "duration": 7,
+      "published": "2026-12-17T09:01:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-17T06:22:05Z"
+    },
     {
       "source": "BBC Global News",
       "kind": "news",
@@ -12,64 +122,14 @@
       "published": "2026-12-17T05:50:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Trump vetoes Epstein files bill minutes before deadline",
-      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
-      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "link": "https://openai.com/business/customer-stories/perfectted",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-17T05:07:15Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-17T04:43:02Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-17T02:00:49Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-17T00:59:09Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-16T21:50:42Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-16T19:26:16Z"
+      "published": "2026-12-17T00:00:00Z"
     },
     {
       "source": "BBC Global News",
@@ -80,26 +140,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptlfdc.mp3",
       "duration": 29,
       "published": "2026-12-16T16:11:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-16T14:22:58Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-      "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-16T14:21:56Z"
     },
     {
       "source": "MIT Technology Review",
@@ -164,9 +204,9 @@
     {
       "source": "OpenAI News",
       "kind": "ai",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "link": "https://openai.com/index/the-judgement-bubble",
       "audio": "",
       "duration": 0,
       "published": "2026-12-15T18:00:00Z"
@@ -174,9 +214,9 @@
     {
       "source": "OpenAI News",
       "kind": "ai",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "link": "https://openai.com/index/the-judgement-bubble",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
       "audio": "",
       "duration": 0,
       "published": "2026-12-15T18:00:00Z"
@@ -200,16 +240,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-15T08:24:23Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-15T08:00:00Z"
     },
     {
       "source": "BBC Global News",
@@ -310,16 +340,6 @@
       "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/0c5ed172/d96f8855.mp3",
       "duration": 46,
       "published": "2026-12-10T10:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its l…",
-      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-09T14:54:05Z"
     },
     {
       "source": "Practical AI",
@@ -440,26 +460,6 @@
       "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/37a0c3e9/eecd5cc2.mp3",
       "duration": 54,
       "published": "2026-10-29T09:00:00Z"
-    },
-    {
-      "source": "BBC 6 Minute English",
-      "kind": "learning",
-      "title": "What should you eat for a better night’s sleep?",
-      "summary": "Have you ever had the feeling of lying awake at night, unable to get to sleep? Many of us know what it is like to struggle with sleep, especially if we have drunk too much tea or coffee before bed! But did you know that your sleep quality…",
-      "link": "http://www.bbc.co.uk/programmes/p0phz9z7",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0phyzz9.mp3",
-      "duration": 7,
-      "published": "2026-10-22T09:56:00Z"
-    },
-    {
-      "source": "Practical AI",
-      "kind": "ai",
-      "title": "Exploit Development, Agentic Vulnerability Discovery, and Fake PoCs",
-      "summary": "AI is changing cybersecurity, accelerating vulnerability research and exploit development while raising new questions about reliability, risk, and guardrails. Daniel and Chris talk with Spencer McIntyre, Director of Exploit Development at…",
-      "link": "https://share.transistor.fm/s/9a42098b",
-      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/9a42098b/0357dcc1.mp3",
-      "duration": 45,
-      "published": "2026-10-22T09:00:00Z"
     }
   ]
 }
