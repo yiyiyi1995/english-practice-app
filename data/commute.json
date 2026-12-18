@@ -1,75 +1,125 @@
 {
-  "updated_at": "2026-12-18T12:54:56.799369Z",
+  "updated_at": "2026-12-18T22:06:02.288500Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "German states back commission to assess possible AfD ban",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-18T21:45:15Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-18T21:18:24Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-18T20:23:54Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-18T19:57:35Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-18T19:55:02Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-18T19:09:26Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Japan to overhaul its defence and security",
+      "summary": "Japan has unveiled a sweeping overhaul of its security policy because of what it describes as \"a strong sense of crisis\". The country's government said its strategy of acquiring long-range missile capabilities could no longer safeguard its…",
+      "link": "http://www.bbc.co.uk/programmes/p0pv15kl",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv13ml.mp3",
+      "duration": 28,
+      "published": "2026-12-18T16:32:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "German states back commission to assess possible ban on far-right AfD",
       "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
       "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-18T12:44:35Z"
+      "published": "2026-12-18T15:51:58Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Eight people die as floods hit Tanzanian capital",
-      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-      "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-18T12:34:50Z"
+      "published": "2026-12-18T12:49:23Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-      "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
-      "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-18T11:57:00Z"
+      "published": "2026-12-18T11:30:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-18T10:55:10Z"
+      "published": "2026-12-18T08:00:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-18T10:44:25Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-18T08:22:27Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-18T07:48:21Z"
+      "published": "2026-12-18T08:00:00Z"
     },
     {
       "source": "BBC Global News",
@@ -82,14 +132,14 @@
       "published": "2026-12-18T06:10:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "link": "https://openai.com/index/market-beyond-your-means",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-18T03:13:59Z"
+      "published": "2026-12-18T00:00:00Z"
     },
     {
       "source": "OpenAI News",
@@ -212,46 +262,6 @@
       "published": "2026-12-16T05:44:00Z"
     },
     {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-16T00:00:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-16T00:00:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-15T18:00:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-15T18:00:00Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Russia and Ukraine begin largest prisoner exchange",
@@ -290,16 +300,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-14T18:07:49Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Woman drugged and raped by husband speaks to BBC",
-      "summary": "The woman at the centre of a landmark rape trial in the UK has told the BBC she believes what happened to her could happen to anyone. Over a 13-year period, Joanne Young’s husband, Philip Young, drugged her, raped her and arranged for stra…",
-      "link": "http://www.bbc.co.uk/programmes/p0pt6rqt",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt6pnc.mp3",
-      "duration": 26,
-      "published": "2026-12-14T16:41:00Z"
     },
     {
       "source": "MIT Technology Review",
