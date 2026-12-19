@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:06:02.288500Z",
+  "updated_at": "2026-12-19T05:22:27.492131Z",
   "items": [
     {
       "source": "BBC World",
@@ -9,7 +9,67 @@
       "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-18T21:45:15Z"
+      "published": "2026-12-19T05:13:33Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Luigi Mangione sentenced to 35 years",
+      "summary": "Luigi Mangione - who admitted to stalking and killing the American healthcare CEO Brian Thompson - has been sentenced to more than 35 years in prison. The federal judge said it was a \"story of so much suffering\". We get the latest from our…",
+      "link": "http://www.bbc.co.uk/programmes/p0pv3k5v",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv3k43.mp3",
+      "duration": 27,
+      "published": "2026-12-19T03:52:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-19T03:33:24Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-19T03:10:23Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-19T00:33:50Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-19T00:12:39Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-18T23:54:54Z"
     },
     {
       "source": "BBC World",
@@ -24,42 +84,12 @@
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-18T20:23:54Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-18T19:57:35Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
       "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
       "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
       "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
       "published": "2026-12-18T19:55:02Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-      "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-18T19:09:26Z"
     },
     {
       "source": "BBC Global News",
@@ -70,26 +100,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv13ml.mp3",
       "duration": 28,
       "published": "2026-12-18T16:32:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-18T15:51:58Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-      "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-18T12:49:23Z"
     },
     {
       "source": "OpenAI News",
@@ -134,9 +144,9 @@
     {
       "source": "OpenAI News",
       "kind": "ai",
-      "title": "Market beyond your means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "link": "https://openai.com/index/market-beyond-your-means",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "audio": "",
       "duration": 0,
       "published": "2026-12-18T00:00:00Z"
@@ -144,12 +154,22 @@
     {
       "source": "OpenAI News",
       "kind": "ai",
-      "title": "Global post-election report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "link": "https://openai.com/index/global-post-election-report",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "link": "https://openai.com/business/customer-stories/qodo",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-17T17:00:00Z"
+      "published": "2026-12-18T00:00:00Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-18T00:00:00Z"
     },
     {
       "source": "BBC Global News",
@@ -200,16 +220,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptp79h.mp3",
       "duration": 29,
       "published": "2026-12-17T05:50:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-17T00:00:00Z"
     },
     {
       "source": "BBC Global News",
@@ -280,16 +290,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-15T08:24:23Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "G20 summit overshadowed by Putin video call",
-      "summary": "President Trump defends Vladimir Putin’s video appearance at the G20 summit saying \"it takes two to tango\" to end the war in Ukraine. Earlier at the gathering of world leaders in Miami, Putin used his address to deny that Russia had invade…",
-      "link": "http://www.bbc.co.uk/programmes/p0pt9dlf",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pt94hq.mp3",
-      "duration": 26,
-      "published": "2026-12-15T06:00:00Z"
     },
     {
       "source": "MIT Technology Review",
