@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-19T05:22:27.492131Z",
+  "updated_at": "2026-12-19T12:22:44.640315Z",
   "items": [
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "The Happy Pod: The gingerbread man that ran away",
+      "summary": "Messages from around the world arrive at the school in Missouri from where Jerry the gingerbread man went missing after being put in the oven. He left the children a note. We speak to three of them, plus their teacher. Also: the experiment…",
+      "link": "http://www.bbc.co.uk/programmes/p0pv1dyr",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv1b2s.mp3",
+      "duration": 26,
+      "published": "2026-12-19T12:00:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-19T11:55:10Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "US says thousands of Somali refugees could be deported",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-19T07:27:23Z"
+    },
     {
       "source": "BBC World",
       "kind": "news",
@@ -10,6 +40,16 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-19T05:13:33Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-19T04:47:47Z"
     },
     {
       "source": "BBC Global News",
@@ -24,26 +64,6 @@
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-19T03:33:24Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-19T03:10:23Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
       "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
       "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
       "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
@@ -54,7 +74,7 @@
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
       "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
       "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "audio": "",
@@ -70,16 +90,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-18T23:54:54Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-18T21:18:24Z"
     },
     {
       "source": "BBC World",
@@ -270,16 +280,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pth15r.mp3",
       "duration": 30,
       "published": "2026-12-16T05:44:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Russia and Ukraine begin largest prisoner exchange",
-      "summary": "Russia and Ukraine are conducting the largest prisoner-of-war exchange so far, involving more than 3,000 people over two days. The deal was agreed as part of negotiations overseen by the United States. Also: EU foreign policy chief, Kaja K…",
-      "link": "http://www.bbc.co.uk/programmes/p0ptdf2t",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptdd5f.mp3",
-      "duration": 31,
-      "published": "2026-12-15T15:58:00Z"
     },
     {
       "source": "MIT Technology Review",
