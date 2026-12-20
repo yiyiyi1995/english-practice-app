@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-20T12:29:01.092725Z",
+  "updated_at": "2026-12-20T21:42:11.404520Z",
   "items": [
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "The Global Story: Why the US is betting on a controversial cancer test",
+      "summary": "Imagine being able to detect dozens of types of cancer with a single blood test, potentially before you even have symptoms. That is the promise of Galleri, a test developed by the American company Grail. This week, it received approval fro…",
+      "link": "http://www.bbc.co.uk/programmes/p0ptys9j",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptyrtw.mp3",
+      "duration": 28,
+      "published": "2026-12-20T20:00:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-20T17:57:08Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-20T15:50:30Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-20T15:29:13Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-20T13:11:23Z"
+    },
     {
       "source": "BBC World",
       "kind": "news",
@@ -14,7 +64,7 @@
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
       "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
       "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "audio": "",
@@ -32,16 +82,6 @@
       "published": "2026-12-20T09:37:08Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-20T05:26:43Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Violent anti-government protests in Israel",
@@ -54,42 +94,12 @@
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-20T04:15:07Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
       "title": "Serbia seeks international help to investigate factory explosion",
       "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
       "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
       "published": "2026-12-20T02:00:53Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-19T20:38:17Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-19T19:12:38Z"
     },
     {
       "source": "BBC Global News",
@@ -240,16 +250,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptp79h.mp3",
       "duration": 29,
       "published": "2026-12-17T05:50:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Hopes fade for Indian miners missing after blast",
-      "summary": "Families of coal miners trapped by an underground blast in a pit in the Indian state of West Bengal on Sunday wait anxiously for news of their loved ones; rescue workers struggle to reach them because of a high level of toxic gases. Multip…",
-      "link": "http://www.bbc.co.uk/programmes/p0ptlgym",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptlfdc.mp3",
-      "duration": 29,
-      "published": "2026-12-16T16:11:00Z"
     },
     {
       "source": "MIT Technology Review",
