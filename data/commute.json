@@ -1,35 +1,95 @@
 {
-  "updated_at": "2026-12-21T15:38:15.022450Z",
+  "updated_at": "2026-12-22T00:43:29.360014Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-      "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-21T15:23:05Z"
+      "published": "2026-12-21T23:02:47Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-21T14:53:39Z"
+      "published": "2026-12-21T22:52:24Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-21T14:30:59Z"
+      "published": "2026-12-21T22:44:35Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everyth…",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-21T19:26:41Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-21T18:58:37Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-21T18:35:49Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-21T17:59:27Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "European team join investigation of Serbia weapons blast",
+      "summary": "A team of European investigators is arriving in Serbia to help establish the cause of an explosion at a munitions plant near Belgrade earlier this month. The blast killed 16 people and injured more than 1700. US intelligence is reported to…",
+      "link": "http://www.bbc.co.uk/programmes/p0pvgb5v",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvg7xb.mp3",
+      "duration": 31,
+      "published": "2026-12-21T16:51:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+      "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-21T16:47:35Z"
     },
     {
       "source": "OpenAI News",
@@ -40,36 +100,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-21T14:00:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-21T13:26:08Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-21T13:08:30Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-21T09:41:29Z"
     },
     {
       "source": "OpenAI News",
@@ -104,22 +134,22 @@
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Many at Stanford want to know why a student charged with rape returned to class",
-      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-21T02:48:47Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
       "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
       "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
       "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
       "published": "2026-12-21T00:12:22Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-21T00:00:00Z"
     },
     {
       "source": "BBC Global News",
@@ -192,16 +222,6 @@
       "published": "2026-12-18T08:00:00Z"
     },
     {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Intelligence failures not to blame for Bondi Beach shootings",
@@ -210,16 +230,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptxqvn.mp3",
       "duration": 31,
       "published": "2026-12-18T06:10:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "US Congress defies Trump veto on Epstein files",
-      "summary": "The US House of Representatives votes by 415 to 5 to push through a bill compelling the Trump administration to release more files about the late sex offender Jeffrey Epstein. President Trump has blocked the move, saying it jeopardises the…",
-      "link": "http://www.bbc.co.uk/programmes/p0pttr5p",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pttq85.mp3",
-      "duration": 27,
-      "published": "2026-12-17T16:55:00Z"
     },
     {
       "source": "Practical AI",
@@ -310,16 +320,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-14T10:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "Why dim software factories are the way forward",
-      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mind…",
-      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-11T18:23:07Z"
     },
     {
       "source": "BBC 6 Minute English",
