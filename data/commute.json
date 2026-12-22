@@ -1,15 +1,85 @@
 {
-  "updated_at": "2026-12-22T14:13:35.415818Z",
+  "updated_at": "2026-12-22T23:13:43.234404Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
       "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
       "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-22T14:07:48Z"
+      "published": "2026-12-22T22:17:03Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-22T21:32:03Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-22T21:08:21Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-22T20:13:34Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-22T20:04:03Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-22T19:00:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-22T17:58:06Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "US Congress passes export controls on AI chips",
+      "summary": "The European Union, Japan and China have criticised US legislation that would impose new restrictions on the export of advanced AI chips -- including those made outside America. It is unclear whether Donald Trump will sign it into law. Gad…",
+      "link": "http://www.bbc.co.uk/programmes/p0pvphsm",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvph43.mp3",
+      "duration": 30,
+      "published": "2026-12-22T17:29:00Z"
     },
     {
       "source": "BBC World",
@@ -19,7 +89,7 @@
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-22T14:04:29Z"
+      "published": "2026-12-22T14:38:28Z"
     },
     {
       "source": "BBC World",
@@ -32,34 +102,14 @@
       "published": "2026-12-22T12:57:35Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "link": "https://openai.com/index/openai-safety-cases-update",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-22T12:47:13Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Major Xbox outage stops some gamers from logging in and playing games",
-      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-22T12:44:31Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-22T11:56:42Z"
+      "published": "2026-12-22T12:00:00Z"
     },
     {
       "source": "MIT Technology Review",
@@ -72,26 +122,6 @@
       "published": "2026-12-22T10:00:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "India bans foreigners from joining anti-government protests",
-      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-      "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-22T07:46:08Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-22T06:00:17Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Interim head chosen to lead United Nations",
@@ -100,6 +130,16 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvjqpd.mp3",
       "duration": 29,
       "published": "2026-12-22T05:40:00Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-22T00:00:00Z"
     },
     {
       "source": "MIT Technology Review",
@@ -162,26 +202,6 @@
       "published": "2026-12-21T05:22:00Z"
     },
     {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-21T00:00:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-21T00:00:00Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "The Global Story: Why the US is betting on a controversial cancer test",
@@ -220,26 +240,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv3k43.mp3",
       "duration": 27,
       "published": "2026-12-19T03:52:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Japan to overhaul its defence and security",
-      "summary": "Japan has unveiled a sweeping overhaul of its security policy because of what it describes as \"a strong sense of crisis\". The country's government said its strategy of acquiring long-range missile capabilities could no longer safeguard its…",
-      "link": "http://www.bbc.co.uk/programmes/p0pv15kl",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv13ml.mp3",
-      "duration": 28,
-      "published": "2026-12-18T16:32:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "link": "https://openai.com/index/human-oversight-of-ai-research",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-18T11:30:00Z"
     },
     {
       "source": "Practical AI",
