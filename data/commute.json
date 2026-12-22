@@ -1,35 +1,105 @@
 {
-  "updated_at": "2026-12-22T00:43:29.360014Z",
+  "updated_at": "2026-12-22T14:13:35.415818Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Why Canada is asking citizens to keep cash on hand",
-      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
-      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-21T23:02:47Z"
+      "published": "2026-12-22T14:07:48Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-21T22:52:24Z"
+      "published": "2026-12-22T14:04:29Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-21T22:44:35Z"
+      "published": "2026-12-22T12:57:35Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-22T12:47:13Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Major Xbox outage stops some gamers from logging in and playing games",
+      "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-22T12:44:31Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-22T11:56:42Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "AI in science: 5 existential questions, answered",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aught…",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-22T10:00:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "India bans foreigners from joining anti-government protests",
+      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+      "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-22T07:46:08Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-22T06:00:17Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Interim head chosen to lead United Nations",
+      "summary": "Diplomats fail to select a new, permanent UN secretary general to succeed Antonio Guterres. It's the first time the security council has failed to agree on a candidate. Instead, they picked Catherine Pollard, a diplomat from Guyana and a U…",
+      "link": "http://www.bbc.co.uk/programmes/p0pvjqzw",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvjqpd.mp3",
+      "duration": 29,
+      "published": "2026-12-22T05:40:00Z"
     },
     {
       "source": "MIT Technology Review",
@@ -42,36 +112,6 @@
       "published": "2026-12-21T19:26:41Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-21T18:58:37Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-21T18:35:49Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-21T17:59:27Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "European team join investigation of Serbia weapons blast",
@@ -80,16 +120,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvg7xb.mp3",
       "duration": 31,
       "published": "2026-12-21T16:51:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-      "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-21T16:47:35Z"
     },
     {
       "source": "OpenAI News",
@@ -132,14 +162,14 @@
       "published": "2026-12-21T05:22:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-21T00:12:22Z"
+      "published": "2026-12-21T00:00:00Z"
     },
     {
       "source": "OpenAI News",
@@ -210,26 +240,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-18T11:30:00Z"
-    },
-    {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "link": "https://openai.com/index/how-we-built-intelligent-ui",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-18T08:00:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Intelligence failures not to blame for Bondi Beach shootings",
-      "summary": "An Australian royal commission has concluded that extra counter-terrorism resources would not have prevented last year's mass shooting at Bondi Beach, in which fifteen people were killed at a Hanukkah celebration. The inquiry, led by a hig…",
-      "link": "http://www.bbc.co.uk/programmes/p0ptxtrv",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptxqvn.mp3",
-      "duration": 31,
-      "published": "2026-12-18T06:10:00Z"
     },
     {
       "source": "Practical AI",
@@ -310,16 +320,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-14T18:07:49Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview…",
-      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-14T10:00:00Z"
     },
     {
       "source": "BBC 6 Minute English",
