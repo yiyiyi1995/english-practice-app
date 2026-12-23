@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-23T06:09:31.320212Z",
+  "updated_at": "2026-12-23T13:56:52.790621Z",
   "items": [
     {
-      "source": "BBC Global News",
+      "source": "BBC World",
       "kind": "news",
-      "title": "Clint Eastwood dies aged 96",
-      "summary": "One of the greats of Hollywood, the actor and director Clint Eastwood, has died at the age of 96. In a statement, his representative said he'd died peacefully at his ranch at Carmel in California. He won four Oscars for his work behind the…",
-      "link": "http://www.bbc.co.uk/programmes/p0pvrdtr",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvr36k.mp3",
-      "duration": 27,
-      "published": "2026-12-23T06:00:00Z"
+      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T13:37:26Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-23T03:54:52Z"
+      "published": "2026-12-23T11:09:01Z"
     },
     {
       "source": "BBC World",
@@ -29,7 +29,57 @@
       "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-23T02:16:02Z"
+      "published": "2026-12-23T10:59:03Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T10:54:54Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T10:18:51Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T08:04:26Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T08:03:46Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Clint Eastwood dies aged 96",
+      "summary": "One of the greats of Hollywood, the actor and director Clint Eastwood, has died at the age of 96. In a statement, his representative said he'd died peacefully at his ranch at Carmel in California. He won four Oscars for his work behind the…",
+      "link": "http://www.bbc.co.uk/programmes/p0pvrdtr",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvr2y5.mp3",
+      "duration": 27,
+      "published": "2026-12-23T06:07:00Z"
     },
     {
       "source": "BBC World",
@@ -40,56 +90,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-23T01:18:57Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-23T01:08:35Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-23T00:36:26Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
-      "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-23T00:23:56Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Inside Trump's $25m deal to buy American Red Cross building",
-      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
-      "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-22T23:17:10Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-22T20:13:34Z"
     },
     {
       "source": "OpenAI News",
