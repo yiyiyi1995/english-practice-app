@@ -1,25 +1,75 @@
 {
-  "updated_at": "2026-12-23T13:56:52.790621Z",
+  "updated_at": "2026-12-23T23:06:59.350714Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-23T13:37:26Z"
+      "published": "2026-12-23T22:16:20Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-23T11:09:01Z"
+      "published": "2026-12-23T18:43:15Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "See the data behind our investigation of deaths at the border",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for oth…",
+      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T17:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexi…",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T17:00:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T16:56:28Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T16:54:36Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T16:02:19Z"
     },
     {
       "source": "BBC World",
@@ -29,37 +79,27 @@
       "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-23T10:59:03Z"
+      "published": "2026-12-23T15:26:37Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Hezbollah attempts to shut down Lebanon's capital",
+      "summary": "Supporters of the Iranian-backed group Hezbollah have blocked roads across Beirut in continuing protests against efforts to disarm the group. Lebanon's prime minister has called for tougher action against Hezbollah. Also: Kenya announces t…",
+      "link": "http://www.bbc.co.uk/programmes/p0pvtzzg",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvtwz5.mp3",
+      "duration": 28,
+      "published": "2026-12-23T15:03:00Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-23T10:54:54Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-      "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-23T10:18:51Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-      "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-23T08:04:26Z"
+      "published": "2026-12-23T12:36:17Z"
     },
     {
       "source": "BBC World",
@@ -82,14 +122,14 @@
       "published": "2026-12-23T06:07:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-      "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "link": "https://openai.com/index/animating-worlds",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-23T01:18:57Z"
+      "published": "2026-12-23T00:00:00Z"
     },
     {
       "source": "OpenAI News",
@@ -192,16 +232,6 @@
       "published": "2026-12-21T06:00:00Z"
     },
     {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "The next generation of game development",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "link": "https://openai.com/index/next-generation-game-development",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-21T05:44:00Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Lebanon's PM pleads for unity after Hezbollah rally",
@@ -230,16 +260,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv76jl.mp3",
       "duration": 29,
       "published": "2026-12-20T04:30:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "The Happy Pod: The gingerbread man that ran away",
-      "summary": "Messages from around the world arrive at the school in Missouri from where Jerry the gingerbread man went missing after being put in the oven. He left the children a note. We speak to three of them, plus their teacher. Also: the experiment…",
-      "link": "http://www.bbc.co.uk/programmes/p0pv1dyr",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv1b2s.mp3",
-      "duration": 26,
-      "published": "2026-12-19T12:00:00Z"
     },
     {
       "source": "Practical AI",
@@ -300,26 +320,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-16T13:00:00Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Ea…",
-      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-15T08:24:23Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "We might be easier to clone than we think",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (…",
-      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-14T18:07:49Z"
     },
     {
       "source": "BBC 6 Minute English",
