@@ -1,35 +1,85 @@
 {
-  "updated_at": "2026-12-22T23:13:43.234404Z",
+  "updated_at": "2026-12-23T06:09:31.320212Z",
   "items": [
     {
-      "source": "BBC World",
+      "source": "BBC Global News",
       "kind": "news",
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-22T22:17:03Z"
+      "title": "Clint Eastwood dies aged 96",
+      "summary": "One of the greats of Hollywood, the actor and director Clint Eastwood, has died at the age of 96. In a statement, his representative said he'd died peacefully at his ranch at Carmel in California. He won four Oscars for his work behind the…",
+      "link": "http://www.bbc.co.uk/programmes/p0pvrdtr",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvr36k.mp3",
+      "duration": 27,
+      "published": "2026-12-23T06:00:00Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-22T21:32:03Z"
+      "published": "2026-12-23T03:54:52Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T02:16:02Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T01:18:57Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
       "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-22T21:08:21Z"
+      "published": "2026-12-23T01:08:35Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T00:36:26Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "summary": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+      "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T00:23:56Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+      "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-22T23:17:10Z"
     },
     {
       "source": "BBC World",
@@ -42,16 +92,6 @@
       "published": "2026-12-22T20:13:34Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-22T20:04:03Z"
-    },
-    {
       "source": "OpenAI News",
       "kind": "ai",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -62,16 +102,6 @@
       "published": "2026-12-22T19:00:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-22T17:58:06Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "US Congress passes export controls on AI chips",
@@ -80,26 +110,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvph43.mp3",
       "duration": 30,
       "published": "2026-12-22T17:29:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-22T14:38:28Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-22T12:57:35Z"
     },
     {
       "source": "OpenAI News",
@@ -230,16 +240,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv1b2s.mp3",
       "duration": 26,
       "published": "2026-12-19T12:00:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Luigi Mangione sentenced to 35 years",
-      "summary": "Luigi Mangione - who admitted to stalking and killing the American healthcare CEO Brian Thompson - has been sentenced to more than 35 years in prison. The federal judge said it was a \"story of so much suffering\". We get the latest from our…",
-      "link": "http://www.bbc.co.uk/programmes/p0pv3k5v",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv3k43.mp3",
-      "duration": 27,
-      "published": "2026-12-19T03:52:00Z"
     },
     {
       "source": "Practical AI",
