@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-23T23:06:59.350714Z",
+  "updated_at": "2026-12-24T06:16:18.055516Z",
   "items": [
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Ukraine-Russia Christmas ceasefire begins",
+      "summary": "A two-day Christmas truce has begun between Russia and Ukraine, following a wave of attacks on Ukrainian cities including Zaporizhzhia and Dnipro. This is the first of three scheduled ceasefires over the holiday period. Also: Catherine Pol…",
+      "link": "http://www.bbc.co.uk/programmes/p0pvxkjz",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvxjk0.mp3",
+      "duration": 29,
+      "published": "2026-12-24T05:43:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-24T05:21:40Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-24T04:50:47Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
+      "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-24T03:38:18Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-24T03:20:17Z"
+    },
     {
       "source": "BBC World",
       "kind": "news",
@@ -9,17 +59,27 @@
       "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-23T22:16:20Z"
+      "published": "2026-12-24T01:46:12Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-23T18:43:15Z"
+      "published": "2026-12-23T23:54:02Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T19:55:03Z"
     },
     {
       "source": "MIT Technology Review",
@@ -52,36 +112,6 @@
       "published": "2026-12-23T16:56:28Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-23T16:54:36Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-23T16:02:19Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-23T15:26:37Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Hezbollah attempts to shut down Lebanon's capital",
@@ -90,26 +120,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvtwz5.mp3",
       "duration": 28,
       "published": "2026-12-23T15:03:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-23T12:36:17Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-23T08:03:46Z"
     },
     {
       "source": "BBC Global News",
@@ -127,6 +137,16 @@
       "title": "Animating worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "link": "https://openai.com/index/animating-worlds",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-23T00:00:00Z"
+    },
+    {
+      "source": "OpenAI News",
+      "kind": "ai",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "audio": "",
       "duration": 0,
       "published": "2026-12-23T00:00:00Z"
@@ -222,16 +242,6 @@
       "published": "2026-12-21T14:00:00Z"
     },
     {
-      "source": "OpenAI News",
-      "kind": "ai",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "link": "https://openai.com/index/gpt-ada-physics",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-21T06:00:00Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Lebanon's PM pleads for unity after Hezbollah rally",
@@ -250,16 +260,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0ptyrtw.mp3",
       "duration": 28,
       "published": "2026-12-20T20:00:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Violent anti-government protests in Israel",
-      "summary": "Demonstrators in Tel Aviv lit fires and threw stones on a major highway after former Israeli prime minister, Benjamin Netanyahu, urged protestors to bring down the government. Dozens of police were injured and there were many arrests. Also…",
-      "link": "http://www.bbc.co.uk/programmes/p0pv76lx",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pv76jl.mp3",
-      "duration": 29,
-      "published": "2026-12-20T04:30:00Z"
     },
     {
       "source": "Practical AI",
