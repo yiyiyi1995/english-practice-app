@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-24T06:16:18.055516Z",
+  "updated_at": "2026-12-24T14:06:55.052464Z",
   "items": [
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-24T13:27:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-24T12:52:12Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-24T12:32:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-24T11:29:05Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-24T11:15:33Z"
+    },
+    {
+      "source": "BBC 6 Minute English",
+      "kind": "learning",
+      "title": "What makes a good gift?",
+      "summary": "Do you prefer to get a present you've asked for, or a surprise? Find out why a surprise gift might not be the best idea and learn some useful vocabulary. Becca and Phil talk about giving and receiving gifts for Christmas or any other speci…",
+      "link": "http://www.bbc.co.uk/programmes/p0pvfs6d",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvfnw7.mp3",
+      "duration": 7,
+      "published": "2026-12-24T11:00:00Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "kind": "ai",
+      "title": "AI is giving people an extreme case of future shock",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away…",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-24T10:00:00Z"
+    },
     {
       "source": "BBC Global News",
       "kind": "news",
@@ -10,16 +80,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvxjk0.mp3",
       "duration": 29,
       "published": "2026-12-24T05:43:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-24T05:21:40Z"
     },
     {
       "source": "BBC World",
@@ -34,12 +94,12 @@
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
-      "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-24T03:38:18Z"
+      "published": "2026-12-24T04:06:39Z"
     },
     {
       "source": "BBC World",
@@ -50,36 +110,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-24T03:20:17Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-24T01:46:12Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-23T23:54:02Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-23T19:55:03Z"
     },
     {
       "source": "MIT Technology Review",
@@ -100,16 +130,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-23T17:00:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-23T16:56:28Z"
     },
     {
       "source": "BBC Global News",
@@ -312,16 +332,6 @@
       "published": "2026-12-16T13:30:00Z"
     },
     {
-      "source": "MIT Technology Review",
-      "kind": "ai",
-      "title": "Making data security an advantage in the AI era",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptog…",
-      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-16T13:00:00Z"
-    },
-    {
       "source": "BBC 6 Minute English",
       "kind": "learning",
       "title": "The future of Vietnam’s coffee",
@@ -440,16 +450,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pldlfg.mp3",
       "duration": 7,
       "published": "2026-11-05T09:36:00Z"
-    },
-    {
-      "source": "BBC 6 Minute English",
-      "kind": "learning",
-      "title": "Is aircon the answer to a heating world?",
-      "summary": "Do you ever feel it is too hot to sleep? With climate change gradually increasing world temperatures, people across the world are becoming increasingly affected by hot weather. In many locations, air conditioning is used to help cool down…",
-      "link": "http://www.bbc.co.uk/programmes/p0pk7d0p",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pk7c8b.mp3",
-      "duration": 6,
-      "published": "2026-10-29T09:09:00Z"
     },
     {
       "source": "Practical AI",
