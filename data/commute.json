@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-24T23:01:18.035558Z",
+  "updated_at": "2026-12-25T06:16:06.208032Z",
   "items": [
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-25T05:56:40Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Netherlands bans Meta smart glasses",
+      "summary": "A Dutch court has banned the sale of Meta's AI-powered smart glasses in the Netherlands over privacy concerns. The tech giant says it will appeal. Also: Donald Trump says he'll decide \"in the next couple of weeks\" whether to launch a US mi…",
+      "link": "http://www.bbc.co.uk/programmes/p0pw246q",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw23z7.mp3",
+      "duration": 28,
+      "published": "2026-12-25T05:42:00Z"
+    },
     {
       "source": "BBC World",
       "kind": "news",
@@ -9,7 +29,17 @@
       "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-24T21:22:33Z"
+      "published": "2026-12-25T01:21:15Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-25T00:22:28Z"
     },
     {
       "source": "BBC World",
@@ -34,22 +64,12 @@
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
       "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
       "published": "2026-12-24T19:16:27Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-24T17:14:35Z"
     },
     {
       "source": "BBC World",
@@ -60,16 +80,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-24T16:58:08Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-24T16:40:54Z"
     },
     {
       "source": "BBC Global News",
@@ -270,16 +280,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-21T14:00:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Lebanon's PM pleads for unity after Hezbollah rally",
-      "summary": "Nawaf Salam, the prime minister of Lebanon, has called on the country to unite against \"sedition\" after Hezbollah staged a huge demonstration in Beirut against the government, which is trying to disarm the militant group. At least one pers…",
-      "link": "http://www.bbc.co.uk/programmes/p0pvbfqg",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvbfpr.mp3",
-      "duration": 26,
-      "published": "2026-12-21T05:22:00Z"
     },
     {
       "source": "Practical AI",
