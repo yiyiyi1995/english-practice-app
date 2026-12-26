@@ -1,15 +1,65 @@
 {
-  "updated_at": "2026-12-26T13:18:15.145600Z",
+  "updated_at": "2026-12-26T21:57:23.979166Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-26T13:05:14Z"
+      "published": "2026-12-26T21:38:10Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-26T20:45:16Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-26T19:03:59Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-26T18:27:47Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-26T16:48:08Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-26T16:14:23Z"
     },
     {
       "source": "BBC World",
@@ -19,27 +69,17 @@
       "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-26T08:34:20Z"
+      "published": "2026-12-26T15:19:58Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Al Jazeera network banned from operating in Pakistan",
-      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-      "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-26T07:05:51Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Japan's defence minister admits failures over soldier's death",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-26T05:10:00Z"
+      "published": "2026-12-26T13:05:14Z"
     },
     {
       "source": "BBC Global News",
@@ -52,26 +92,6 @@
       "published": "2026-12-26T04:27:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-25T21:15:05Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-25T21:01:04Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "The Happy Pod: The best stories of 2026",
@@ -82,16 +102,6 @@
       "published": "2026-12-25T18:00:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-      "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-25T17:42:42Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Netherlands bans Meta smart glasses",
@@ -100,16 +110,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw23z7.mp3",
       "duration": 28,
       "published": "2026-12-25T05:42:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-25T00:22:28Z"
     },
     {
       "source": "BBC Global News",
