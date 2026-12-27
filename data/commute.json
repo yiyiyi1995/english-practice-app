@@ -1,25 +1,55 @@
 {
-  "updated_at": "2026-12-26T21:57:23.979166Z",
+  "updated_at": "2026-12-27T05:54:07.516086Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+      "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-26T21:38:10Z"
+      "published": "2026-12-27T05:20:03Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-26T20:45:16Z"
+      "published": "2026-12-27T05:17:18Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Cuban president vows not to surrender to US aggression",
+      "summary": "President Miguel Díaz-Canel says Cuba will not surrender in the face of US aggression, as American military activity fuels fears of an attack similar to the operation that ousted the Maduro regime in Venezuela. Also: Israel kills Hezbollah…",
+      "link": "http://www.bbc.co.uk/programmes/p0pw8f8y",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw8f4p.mp3",
+      "duration": 28,
+      "published": "2026-12-27T04:56:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-27T00:40:13Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-26T23:03:13Z"
     },
     {
       "source": "BBC World",
@@ -30,16 +60,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-26T19:03:59Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-26T18:27:47Z"
     },
     {
       "source": "BBC World",
@@ -60,16 +80,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-26T16:14:23Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-26T15:19:58Z"
     },
     {
       "source": "BBC World",
@@ -220,16 +230,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-22T19:00:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "US Congress passes export controls on AI chips",
-      "summary": "The European Union, Japan and China have criticised US legislation that would impose new restrictions on the export of advanced AI chips -- including those made outside America. It is unclear whether Donald Trump will sign it into law. Gad…",
-      "link": "http://www.bbc.co.uk/programmes/p0pvphsm",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvph43.mp3",
-      "duration": 30,
-      "published": "2026-12-22T17:29:00Z"
     },
     {
       "source": "OpenAI News",
