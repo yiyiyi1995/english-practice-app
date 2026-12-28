@@ -1,15 +1,25 @@
 {
-  "updated_at": "2026-12-28T06:48:58.726996Z",
+  "updated_at": "2026-12-28T22:35:20.486149Z",
   "items": [
     {
       "source": "BBC Global News",
       "kind": "news",
-      "title": "Trump won't sign, or veto, China AI chip bill",
-      "summary": "President Trump says he won't sign the bill limiting AI chip exports because it would do \"serious damage\" to US China relations. However, he won't veto the bill either which means it will automatially become law after 10 days. Also: US pol…",
-      "link": "http://www.bbc.co.uk/programmes/p0pwc9wf",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwc9hc.mp3",
-      "duration": 27,
-      "published": "2026-12-28T05:27:00Z"
+      "title": "US attack on Cuba",
+      "summary": "President Trump says a naval shipyard in the port of Havana, which could build and attack test drones capable of threatening the US, was targeted and destroyed in American air strikes. He said there would only be further action if Cuba tri…",
+      "link": "http://www.bbc.co.uk/programmes/p0pwf3sx",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwf3f3.mp3",
+      "duration": 18,
+      "published": "2026-12-28T13:26:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-28T10:58:53Z"
     },
     {
       "source": "BBC World",
@@ -19,7 +29,27 @@
       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-28T04:52:41Z"
+      "published": "2026-12-28T08:29:23Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-28T07:15:27Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Trump won't sign, or veto, China AI chip bill",
+      "summary": "President Trump says he won't sign the bill limiting AI chip exports because it would do \"serious damage\" to US China relations. However, he won't veto the bill either which means it will automatially become law after 10 days. Also: US pol…",
+      "link": "http://www.bbc.co.uk/programmes/p0pwc9wf",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwc9hc.mp3",
+      "duration": 27,
+      "published": "2026-12-28T05:27:00Z"
     },
     {
       "source": "BBC World",
@@ -62,16 +92,6 @@
       "published": "2026-12-27T23:05:52Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-27T22:37:54Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "The Global Story: The politics of time",
@@ -90,16 +110,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-27T17:51:10Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-27T13:34:38Z"
     },
     {
       "source": "BBC Global News",
@@ -170,16 +180,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-24T10:00:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Ukraine-Russia Christmas ceasefire begins",
-      "summary": "A two-day Christmas truce has begun between Russia and Ukraine, following a wave of attacks on Ukrainian cities including Zaporizhzhia and Dnipro. This is the first of three scheduled ceasefires over the holiday period. Also: Catherine Pol…",
-      "link": "http://www.bbc.co.uk/programmes/p0pvxkjz",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvxjk0.mp3",
-      "duration": 29,
-      "published": "2026-12-24T05:43:00Z"
     },
     {
       "source": "MIT Technology Review",
