@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-28T22:35:20.486149Z",
+  "updated_at": "2026-12-29T07:17:23.296330Z",
   "items": [
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "What's next after US strikes on Cuba?",
+      "summary": "Cuba's president, Miguel Diaz-Canel, has accused the US of seeking to exterminate the Cuban people and insisted that nothing would force his country to make concessions. Donald Trump has said military action \"may go all the way\", but his s…",
+      "link": "http://www.bbc.co.uk/programmes/p0pwh07v",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwgy6m.mp3",
+      "duration": 27,
+      "published": "2026-12-29T05:53:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-29T05:11:42Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-29T01:41:10Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-29T00:02:30Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-28T20:03:17Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+      "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-28T19:00:14Z"
+    },
     {
       "source": "BBC Global News",
       "kind": "news",
@@ -12,36 +72,6 @@
       "published": "2026-12-28T13:26:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-28T10:58:53Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-28T08:29:23Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Japan executes man who stabbed 19 people in a care home",
-      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-      "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-28T07:15:27Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Trump won't sign, or veto, China AI chip bill",
@@ -50,16 +80,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwc9hc.mp3",
       "duration": 27,
       "published": "2026-12-28T05:27:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-28T03:37:58Z"
     },
     {
       "source": "BBC World",
@@ -80,16 +100,6 @@
       "audio": "",
       "duration": 0,
       "published": "2026-12-28T01:13:42Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-27T23:05:52Z"
     },
     {
       "source": "BBC Global News",
@@ -150,16 +160,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw23z7.mp3",
       "duration": 28,
       "published": "2026-12-25T05:42:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "Ukraine and Russia accuse each other of ceasefire violations",
-      "summary": "Ukraine and Russia accuse each other of violating a Christmas ceasefire. Russia says there were 300 breaches by Ukraine. Kyiv accuses Moscow of drone and artillery attacks. Earlier President Zelensky of Ukraine called for an extension of t…",
-      "link": "http://www.bbc.co.uk/programmes/p0pw06ky",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pw05dk.mp3",
-      "duration": 26,
-      "published": "2026-12-24T15:40:00Z"
     },
     {
       "source": "BBC 6 Minute English",
