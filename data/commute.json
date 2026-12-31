@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-31T06:37:00.572865Z",
+  "updated_at": "2026-12-31T19:55:59.687364Z",
   "items": [
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-31T17:53:40Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-31T17:09:13Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Dozens killed in Kashmir avalanche",
+      "summary": "Rescue operations are under way in Indian-administered Kashmir, where more than 30 people have been killed and dozens more are missing after a massive avalanche. Snow and debris engulfed houses as they swept through a village in the Gurez…",
+      "link": "http://www.bbc.co.uk/programmes/p0pwtl0w",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwtj0p.mp3",
+      "duration": 31,
+      "published": "2026-12-31T15:30:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-31T14:55:56Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-31T12:33:17Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-31T11:08:35Z"
+    },
+    {
+      "source": "BBC 6 Minute English",
+      "kind": "learning",
+      "title": "Why can alcohol make you anxious?",
+      "summary": "It's New Year's Eve, which for many people around the world means a party, and perhaps an alcoholic drink. Becca and Phil find out how drinking alcohol affects your brain and why it can make you feel anxious the day after drinking. Learn m…",
+      "link": "http://www.bbc.co.uk/programmes/p0pvfv2d",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvfsg8.mp3",
+      "duration": 6,
+      "published": "2026-12-31T11:00:00Z"
+    },
     {
       "source": "BBC World",
       "kind": "news",
@@ -9,7 +79,17 @@
       "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-31T06:32:41Z"
+      "published": "2026-12-31T10:52:37Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2026-12-31T08:35:33Z"
     },
     {
       "source": "BBC World",
@@ -19,7 +99,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2026-12-31T05:26:06Z"
+      "published": "2026-12-31T07:20:23Z"
     },
     {
       "source": "BBC Global News",
@@ -30,66 +110,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwqwz1.mp3",
       "duration": 26,
       "published": "2026-12-31T05:22:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-31T01:52:39Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-31T01:16:09Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-30T21:03:27Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-30T18:49:24Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-30T18:02:06Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-30T16:27:31Z"
     },
     {
       "source": "BBC Global News",
@@ -150,16 +170,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwc9hc.mp3",
       "duration": 27,
       "published": "2026-12-28T05:27:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "The Global Story: The politics of time",
-      "summary": "President Donald Trump has voiced his support for a bill going through Congress which aims to move the United States to Daylight Saving Time permanently, and abolish changing the clocks bi-annually. It’s not the first time that the US gove…",
-      "link": "http://www.bbc.co.uk/programmes/p0pvysvl",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pvysfh.mp3",
-      "duration": 27,
-      "published": "2026-12-27T20:00:00Z"
     },
     {
       "source": "BBC 6 Minute English",
@@ -440,16 +450,6 @@
       "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/1b301bdc/b7154aa0.mp3",
       "duration": 48,
       "published": "2026-11-05T10:00:00Z"
-    },
-    {
-      "source": "BBC 6 Minute English",
-      "kind": "learning",
-      "title": "Could vaccines cure cancer?",
-      "summary": "When was the last time you had a vaccination, and what was it for? Many of us get vaccinations when we are children or when we go travelling, but did you know that scientists have been developing vaccines that can be personalised to help y…",
-      "link": "http://www.bbc.co.uk/programmes/p0pldm3h",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pldlfg.mp3",
-      "duration": 7,
-      "published": "2026-11-05T09:36:00Z"
     },
     {
       "source": "Practical AI",
