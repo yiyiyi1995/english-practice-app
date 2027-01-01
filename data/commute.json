@@ -1,6 +1,96 @@
 {
-  "updated_at": "2027-01-01T07:04:55.058587Z",
+  "updated_at": "2027-01-01T19:56:40.406883Z",
   "items": [
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Truck explosion in New York City injures eight people",
+      "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2027-01-01T19:12:43Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2027-01-01T19:10:11Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2027-01-01T18:18:02Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2027-01-01T17:37:50Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2027-01-01T17:12:38Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2027-01-01T16:22:45Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2027-01-01T15:21:46Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "Gaza officials: Israeli strikes kill 15 Palestinians",
+      "summary": "The Gaza civil defence service, which operates under the Hamas-led government, says at least 15 people have been killed in Israeli attacks today. In one incident, eight family members, including two children and two women, are reported to…",
+      "link": "http://www.bbc.co.uk/programmes/p0pwysxp",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwys3q.mp3",
+      "duration": 27,
+      "published": "2027-01-01T15:14:00Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2027-01-01T11:47:07Z"
+    },
     {
       "source": "BBC Global News",
       "kind": "news",
@@ -12,76 +102,6 @@
       "published": "2027-01-01T05:44:00Z"
     },
     {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2027-01-01T04:10:27Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2027-01-01T02:52:11Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2027-01-01T01:43:18Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2027-01-01T01:08:55Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-31T21:46:27Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-31T21:09:02Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-31T20:15:31Z"
-    },
-    {
       "source": "BBC Global News",
       "kind": "news",
       "title": "Dozens killed in Kashmir avalanche",
@@ -90,16 +110,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwtj0p.mp3",
       "duration": 31,
       "published": "2026-12-31T15:30:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2026-12-31T12:33:17Z"
     },
     {
       "source": "BBC 6 Minute English",
@@ -160,16 +170,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwgy6m.mp3",
       "duration": 27,
       "published": "2026-12-29T05:53:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "US attack on Cuba",
-      "summary": "President Trump says a naval shipyard in the port of Havana, which could build and attack test drones capable of threatening the US, was targeted and destroyed in American air strikes. He said there would only be further action if Cuba tri…",
-      "link": "http://www.bbc.co.uk/programmes/p0pwf3sx",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwf3f3.mp3",
-      "duration": 18,
-      "published": "2026-12-28T13:26:00Z"
     },
     {
       "source": "BBC 6 Minute English",
