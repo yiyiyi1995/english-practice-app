@@ -1,25 +1,55 @@
 {
-  "updated_at": "2027-01-01T19:56:40.406883Z",
+  "updated_at": "2027-01-02T06:36:23.760788Z",
   "items": [
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Truck explosion in New York City injures eight people",
-      "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
-      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2027-01-01T19:12:43Z"
+      "published": "2027-01-02T06:21:36Z"
+    },
+    {
+      "source": "BBC Global News",
+      "kind": "news",
+      "title": "US and Israel launch new strikes on Iran",
+      "summary": "The US and Israel have attacked Iran with Donald Trump saying the strikes, which targeted military leaders and launch sites, are not over \"by a long shot\". Iran has vowed a \"crushing and decisive response\" to the attacks, which were heard…",
+      "link": "http://www.bbc.co.uk/programmes/p0px0bf2",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0px0b6y.mp3",
+      "duration": 29,
+      "published": "2027-01-02T05:00:00Z"
     },
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
       "audio": "",
       "duration": 0,
-      "published": "2027-01-01T19:10:11Z"
+      "published": "2027-01-02T03:28:53Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2027-01-02T02:33:52Z"
+    },
+    {
+      "source": "BBC World",
+      "kind": "news",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "audio": "",
+      "duration": 0,
+      "published": "2027-01-01T22:20:53Z"
     },
     {
       "source": "BBC World",
@@ -54,16 +84,6 @@
     {
       "source": "BBC World",
       "kind": "news",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2027-01-01T16:22:45Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
       "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
       "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
       "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
@@ -80,16 +100,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwys3q.mp3",
       "duration": 27,
       "published": "2027-01-01T15:14:00Z"
-    },
-    {
-      "source": "BBC World",
-      "kind": "news",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "audio": "",
-      "duration": 0,
-      "published": "2027-01-01T11:47:07Z"
     },
     {
       "source": "BBC Global News",
@@ -160,16 +170,6 @@
       "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwjyk0.mp3",
       "duration": 26,
       "published": "2026-12-29T15:30:00Z"
-    },
-    {
-      "source": "BBC Global News",
-      "kind": "news",
-      "title": "What's next after US strikes on Cuba?",
-      "summary": "Cuba's president, Miguel Diaz-Canel, has accused the US of seeking to exterminate the Cuban people and insisted that nothing would force his country to make concessions. Donald Trump has said military action \"may go all the way\", but his s…",
-      "link": "http://www.bbc.co.uk/programmes/p0pwh07v",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pwgy6m.mp3",
-      "duration": 27,
-      "published": "2026-12-29T05:53:00Z"
     },
     {
       "source": "BBC 6 Minute English",
